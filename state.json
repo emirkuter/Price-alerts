@@ -25,21 +25,23 @@
       "USYC/USD",
       "SUI/USD",
       "USDY/USD",
+      "UNI/USD",
       "GRAM/USD",
       "EURSAFO/USD",
-      "UNI/USD",
       "BUIDL/USD",
       "HBAR/USD",
       "SHIB/USD"
     ],
-    "checked_at": "2026-12-11T20:12:21.105291+00:00"
+    "checked_at": null
   },
   "RAIN/USD": "2026-11-15T00:00:00+00:00",
   "NEAR/USD": "2026-11-09T04:00:00+00:00",
   "UNI/USD": "2026-11-20T16:00:00+00:00",
   "LTC/USD": "2026-12-09T16:00:00+00:00",
-  "AVAX/USD": "2026-12-09T16:00:00+00:00",
-  "_unsupported_crypto": {},
+  "AVAX/USD": "2026-12-12T04:00:00+00:00",
+  "_unsupported_crypto": {
+    "USYC/USD": "2026-12-12T10:35:59.571710+00:00"
+  },
   "SUI/USD": "2026-12-10T04:00:00+00:00",
   "HBAR/USD": "2026-12-08T04:00:00+00:00",
   "BNB/USD": "2026-12-04T20:00:00+00:00",
