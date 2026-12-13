@@ -18,26 +18,26 @@
       "XLM/USD",
       "BCH/USD",
       "NEAR/USD",
-      "BTW/USD",
       "LTC/USD",
+      "BTW/USD",
       "CC/USD",
       "AVAX/USD",
-      "USYC/USD",
       "SUI/USD",
       "USDY/USD",
       "UNI/USD",
       "GRAM/USD",
       "EURSAFO/USD",
-      "BUIDL/USD",
       "HBAR/USD",
-      "SHIB/USD"
+      "BUIDL/USD",
+      "SHIB/USD",
+      "OKB/USD"
     ],
-    "checked_at": null
+    "checked_at": "2026-12-13T02:14:50.456960+00:00"
   },
   "RAIN/USD": "2026-11-15T00:00:00+00:00",
-  "NEAR/USD": "2026-11-09T04:00:00+00:00",
+  "NEAR/USD": "2026-12-12T20:00:00+00:00",
   "UNI/USD": "2026-11-20T16:00:00+00:00",
-  "LTC/USD": "2026-12-09T16:00:00+00:00",
+  "LTC/USD": "2026-12-12T20:00:00+00:00",
   "AVAX/USD": "2026-12-12T04:00:00+00:00",
   "_unsupported_crypto": {
     "USYC/USD": "2026-12-12T10:35:59.571710+00:00"
