@@ -7,7 +7,6 @@
       "XRP/USD",
       "SOL/USD",
       "TRX/USD",
-      "HYPE/USD",
       "ZEC/USD",
       "DOGE/USD",
       "XMR/USD",
@@ -30,9 +29,10 @@
       "HBAR/USD",
       "TAO/USD",
       "SHIB/USD",
-      "QNT/USD"
+      "QNT/USD",
+      "U/USD"
     ],
-    "checked_at": null
+    "checked_at": "2026-12-20T23:57:24.373259+00:00"
   },
   "RAIN/USD": "2026-11-15T00:00:00+00:00",
   "NEAR/USD": "2026-12-15T16:00:00+00:00",
