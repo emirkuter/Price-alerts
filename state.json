@@ -13,7 +13,6 @@
       "DOGE/USD",
       "XMR/USD",
       "LINK/USD",
-      "WBT/USD",
       "ADA/USD",
       "XLM/USD",
       "BCH/USD",
@@ -21,16 +20,17 @@
       "LTC/USD",
       "NEAR/USD",
       "UNI/USD",
-      "AVAX/USD",
       "USYC/USD",
+      "AVAX/USD",
       "USDY/USD",
-      "SUI/USD",
       "EURSAFO/USD",
+      "SUI/USD",
       "GRAM/USD",
       "HBAR/USD",
       "TAO/USD",
       "SHIB/USD",
-      "U/USD"
+      "U/USD",
+      "QNT/USD"
     ],
     "checked_at": null
   },
@@ -41,7 +41,8 @@
   "AVAX/USD": "2026-12-18T16:00:00+00:00",
   "_unsupported_crypto": {
     "BUIDL/USD": "2026-12-22T02:54:34.779588+00:00",
-    "WBT/USD": "2026-12-22T09:38:19.926732+00:00"
+    "WBT/USD": "2026-12-22T09:38:19.926732+00:00",
+    "LEO/USD": "2026-12-22T17:12:15.182622+00:00"
   },
   "SUI/USD": "2026-12-21T20:00:00+00:00",
   "HBAR/USD": "2026-12-20T00:00:00+00:00",
@@ -49,7 +50,7 @@
   "XRP/USD": "2026-12-19T16:00:00+00:00",
   "SOL/USD": "2026-12-07T20:00:00+00:00",
   "TRX/USD": "2026-12-07T20:00:00+00:00",
-  "DOGE/USD": "2026-12-21T08:00:00+00:00",
+  "DOGE/USD": "2026-12-22T12:00:00+00:00",
   "XMR/USD": "2026-12-21T08:00:00+00:00",
   "LINK/USD": "2026-12-19T12:00:00+00:00",
   "BCH/USD": "2026-12-20T12:00:00+00:00",
